@@ -1,0 +1,3 @@
+LootBox — versão pública com catálogo incorporado.
+Todos os produtos e imagens exportados foram incorporados ao HTML para publicação estática.
+O painel administrativo permanece oculto nesta versão pública.
